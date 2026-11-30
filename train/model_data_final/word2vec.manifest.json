@@ -1,0 +1,6 @@
+{
+  "fingerprint": "d247dcc98531ad9d8a513c08d08a304fd25c8b0ce340aa14c5fe9503c486e260",
+  "epochs": 5,
+  "embedding_sha256": "b8c98b36d8acfaa29bd541423e211de394649512a5f371f9c8e4fc5e2376654a",
+  "word2vec_sha256": "0f5662e4f6e66770bc2e1336c32d75db9ff71c929e25042b6e2c0caa6aef7f78"
+}

@@ -1,0 +1,8 @@
+torch>=2.6
+numpy
+gensim
+transformers>=4.48,<5
+sentencepiece
+sacremoses
+sentence-transformers
+ijson

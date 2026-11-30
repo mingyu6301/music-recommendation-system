@@ -1,0 +1,19 @@
+{
+  "songs": 20672,
+  "dimension": 128,
+  "weights": {
+    "lyrics": 0.4,
+    "comments": 0.4,
+    "track_tags": 0.08,
+    "artist_tags": 0.02,
+    "wiki": 0.1
+  },
+  "with_field": {
+    "lyrics": 20672,
+    "comments": 20671,
+    "track_tags": 1458,
+    "artist_tags": 20651,
+    "wiki": 8245
+  },
+  "note": "lyrics_comments is an ablation of the SAME v7-trained encoder, not the old v6 model."
+}

@@ -1,0 +1,28 @@
+
+[
+  {
+    "query_id": "Q001",
+    "query": "슬프지만 슬픔을 이겨내려는 의지가 담긴 노래",
+    "tags": ["hopeful", "uplifting", "inspirational", "resilience"]
+  },
+  {
+    "query_id": "Q002",
+    "query": "사랑하는 사람과 헤어져 슬픈 노래",
+    "tags": ["sad", "heartbreak", "breakup", "melancholy"]
+  },
+  {
+    "query_id": "Q003",
+    "query": "신나고 행복한 기분을 느낄 수 있는 노래",
+    "tags": ["happy", "upbeat", "cheerful", "energetic"]
+  },
+  {
+    "query_id": "Q004",
+    "query": "혼자 있는 밤에 외로움을 표현하는 노래",
+    "tags": ["lonely", "loneliness", "melancholy", "sad"]
+  },
+  {
+    "query_id": "Q005",
+    "query": "새로운 도전을 시작할 때 자신감을 주는 노래",
+    "tags": ["motivational", "inspirational", "uplifting", "empowering"]
+  }
+]

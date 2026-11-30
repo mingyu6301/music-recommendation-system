@@ -1,0 +1,29 @@
+{
+  "version": "lastfm-v7",
+  "fingerprint": "d247dcc98531ad9d8a513c08d08a304fd25c8b0ce340aa14c5fe9503c486e260",
+  "artifact_hashes": {
+    "word_to_id.json": "3067e0c6f512d87d40f1e6ba376b654b945ab34583dc4652a154ae5a82af6ce2",
+    "catalog.json": "a9a1711605fdb1d30f05104ab559f957bd15ccc38f55722fdbf2b39d9db98f00",
+    "train.jsonl": "192c04bb47feec78d544f03c64428160be4eedef84a7f285b2add4e386956f1c",
+    "valid.jsonl": "6824cb1e5ba205e8d800c000f455192d8eb54b586b77cdac93ff7cf643d1aa73",
+    "test.jsonl": "1b973118c8c2482d59190583fb47c9d766fed00573dd97069e0a79e2b478a48d"
+  },
+  "source_hashes": {
+    "cleaned_dataset_v6_2.json": "fa08564c0775ce8983d1a92fb175e55c6903f555cc5601e75d0e35cb2d8183d0",
+    "lastfm_all.jsonl": "embedded_in_final_dataset"
+  },
+  "fields": [
+    "lyrics",
+    "comments",
+    "track_tags",
+    "artist_tags",
+    "wiki"
+  ],
+  "weights": {
+    "lyrics": 0.4,
+    "comments": 0.4,
+    "track_tags": 0.08,
+    "artist_tags": 0.02,
+    "wiki": 0.1
+  }
+}
